@@ -14,8 +14,8 @@
 		<tags>
 			<tag>stable</tag>
 		</tags>
-		<maintainer><![CDATA[ Phoca.cz ]]></maintainer>
-		<maintainerurl>https://www.phoca.cz/</maintainerurl>
+		<maintainer><![CDATA[ Phoca FOSS & Open Source Community ]]></maintainer>
+		<maintainerurl>https://github.com/PhocaCz</maintainerurl>
 		<section>Updates</section>
 		<targetplatform name="joomla" version="4\.*"/>
 		<client>administrator</client>
@@ -34,8 +34,8 @@
 		<tags>
 			<tag>stable</tag>
 		</tags>
-		<maintainer><![CDATA[ Phoca.cz ]]></maintainer>
-		<maintainerurl>https://www.phoca.cz/</maintainerurl>
+		<maintainer><![CDATA[ Phoca FOSS & Open Source Community ]]></maintainer>
+		<maintainerurl>https://github.com/PhocaCz</maintainerurl>
 		<section>Updates</section>
 		<targetplatform name="joomla" version="5\.*"/>
 		<client>administrator</client>
@@ -45,19 +45,20 @@
 		<description><![CDATA[ Phoca Top Menu Module - a Joomla! CMS module which displays horizontal top menu in Joomla! administration. ]]></description>
 		<element>mod_phocatopmenu</element>
 		<type>module</type>
-		<version>6.0.0</version>
-		<infourl title="Phoca Top Menu Module 6.0.0">https://www.phoca.cz/</infourl>
+		<version>6.0.1</version>
+		<infourl title="Phoca Top Menu Module 6.0.1">https://www.phoca.cz/</infourl>
+		<changelogurl>https://raw.githubusercontent.com/PhocaCz/PhocaTopMenuModule/master/changelog6.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaTopMenuModule/releases/download/6.0.0/mod_phocatopmenu_v6.0.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaTopMenuModule/releases/download/6.0.1/mod_phocatopmenu_v6.0.1.zip</downloadurl>
 		</downloads>
-		<sha512>1f27c0a842118656bd53cad6550d6fb8c789ef577b4fd05da4981c9cd1ec4f9f7c95a26fd47803ccec3a3b1a9d0f7d2f7e3cbab3433aac06af3c2a194e18c70e</sha512>
+		<sha512>a105e9af08994571eee2ae5aa5739ce1c62f7d2d03edcfddf77cea36254d3fdf48a563997f0ffb60b42f81834ac378edcff7cf5b58032439d7e8d65ff2b31481</sha512>
 		<tags>
 			<tag>stable</tag>
 		</tags>
-		<maintainer><![CDATA[ Phoca.cz ]]></maintainer>
-		<maintainerurl>https://www.phoca.cz/</maintainerurl>
+		<maintainer><![CDATA[ Phoca FOSS & Open Source Community ]]></maintainer>
+		<maintainerurl>https://github.com/PhocaCz</maintainerurl>
 		<section>Updates</section>
-		<targetplatform name="joomla" version="(5|6)\.*"/>
+		<targetplatform name="joomla" version="6\.*"/>
 		<client>administrator</client>
 	</update>
 </updates>

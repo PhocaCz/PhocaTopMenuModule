@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+	<changelog>
+		<element>mod_phocatopmenu</element>
+		<type>module</type>
+		<version>6.0.1</version>
+		<change>
+			<item><![CDATA[Expanded custom CSS support to allow more CSS syntax.]]></item>
+		</change>
+		<note>
+			<item><![CDATA[Updated to use newer Joomla APIs.]]></item>
+		</note>
+	</changelog>
+</changelogs>
