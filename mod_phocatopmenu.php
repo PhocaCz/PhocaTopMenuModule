@@ -48,10 +48,8 @@ if ($sticky_navbar === 1) {
     $cssOutput .= <<<CSS
 .ph-topmenu-navbar {
     position: sticky;
-    top: 0;
-    height: 3rem;
+    top: 0;    
 }
-
 .subhead {
     top: 3rem;
 }
