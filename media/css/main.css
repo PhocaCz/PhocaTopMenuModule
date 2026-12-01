@@ -153,6 +153,7 @@
 }
 
 
+/* @media only screen and (max-width: 768px) {*/
 @media only screen and (width < 768px) {
   .ph-topmenu-navbar {
     display: none;
@@ -180,5 +181,22 @@
 
 	.ph-topmenu-default {
 		background: #000;
+	}
+}
+
+/* Override in user.css for specific needs */
+@media (min-width: 992px) {
+	#phtopmenu .navbar-nav > li.dropdown:nth-last-child(2) > .dropdown-menu,
+	#phtopmenu .navbar-nav > li.dropdown:last-child > .dropdown-menu {
+		left: auto;
+		right: 0;
+		max-width: calc(100vw - 20px);
+	}
+
+	#phtopmenu .navbar-nav > li.dropdown:nth-last-child(2) .dropdown-menu .dropdown-menu,
+	#phtopmenu .navbar-nav > li.dropdown:last-child .dropdown-menu .dropdown-menu {
+		left: auto;
+		right: 100%;
+		top: 0;
 	}
 }

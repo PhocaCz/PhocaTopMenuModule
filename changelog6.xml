@@ -3,6 +3,19 @@
 	<changelog>
 		<element>mod_phocatopmenu</element>
 		<type>module</type>
+		<version>6.0.2</version>
+		<addition>
+			<item><![CDATA[Added new parameter: Hide Joomla Side Menu]]></item>
+			<item><![CDATA[Added "Getting Started" section to the description]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Changed custom CSS options]]></item>
+			<item><![CDATA[Added CSS rule to align submenus to the left near the right edge of the screen]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>mod_phocatopmenu</element>
+		<type>module</type>
 		<version>6.0.1</version>
 		<change>
 			<item><![CDATA[Expanded custom CSS support to allow more CSS syntax.]]></item>

@@ -10,7 +10,7 @@
 	"nameSpace": "Joomla\\Module\\Phocatopmenu",
 	"projectUrl": "https://www.phoca.cz/phoca-top-menu-module",
 	"projectDocumentationUrl": "https://www.phoca.cz/documentation/",
-	"projectDownloadInfo": "https://www.phoca.cz/download/71-phoca-modules/123-phoca-top-menu-module",
+	"projectDownloadInformation": "https://www.phoca.cz/download/71-phoca-modules/123-phoca-top-menu-module",
 	"projectDemo" : {
 	},
 	"projectColor": "#C14641",

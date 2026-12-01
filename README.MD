@@ -66,7 +66,7 @@ If you need additional information beyond this GitHub repository, further docume
 ### Version (Joomla! 5.x - no longer supported)
 5.1.1
 ### Version (Joomla! 6.x)
-6.0.1
+6.0.2
 
 ### License
 
