@@ -23,10 +23,11 @@ $lang = $app->getLanguage();
 $lang->load('mod_menu.sys');
 $lang->load('mod_menu');
 
-$open_menu     = (int) $params->get('open_menu', 2);
-$theme_style   = (string) $params->get('theme_style', 'black');
-$custom_css    = (string) $params->get('custom_css', '');
-$sticky_navbar = (int) $params->get('sticky_navbar', 0);
+$open_menu      = (int) $params->get('open_menu', 2);
+$theme_style    = (string) $params->get('theme_style', 'black');
+$custom_css     = (string) $params->get('custom_css', '');
+$sticky_navbar  = (int) $params->get('sticky_navbar', 0);
+$hide_jsidemenu = (int) $params->get('hide_jsidemenu', 0);
 
 $wa->useScript('core');
 // $wa->useScript('jquery');
@@ -47,12 +48,18 @@ if ($sticky_navbar === 1) {
     $cssOutput .= <<<CSS
 .ph-topmenu-navbar {
     position: sticky;
-    top: 0;
-    height: 3rem;
+    top: 0;    
 }
-
 .subhead {
     top: 3rem;
+}
+CSS;
+}
+
+if ($hide_jsidemenu === 1) {
+    $cssOutput .= <<<CSS
+@media (width >= 768px) {
+    #sidebar-wrapper {display: none;}
 }
 CSS;
 }
