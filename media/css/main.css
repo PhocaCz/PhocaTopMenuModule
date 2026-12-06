@@ -185,6 +185,7 @@
 }
 
 /* Override in user.css for specific needs */
+/*
 @media (min-width: 992px) {
 	#phtopmenu .navbar-nav > li.dropdown:nth-last-child(2) > .dropdown-menu,
 	#phtopmenu .navbar-nav > li.dropdown:last-child > .dropdown-menu {
@@ -198,5 +199,22 @@
 		left: auto;
 		right: 100%;
 		top: 0;
+	}
+}
+*/
+
+/* Override in user.css */
+@media (min-width: 992px) {
+	#phtopmenu.menu-near-right-edge .navbar-nav > li.dropdown:last-child > .dropdown-menu {
+	left: auto;
+	right: 0;
+	max-width: calc(100vw - 12px);
+	}
+
+	#phtopmenu.menu-near-right-edge .navbar-nav > li.dropdown:last-child .dropdown-menu .dropdown-menu,
+	#phtopmenu.menu-near-right-edge .navbar-nav > li.dropdown:nth-last-child(2) .dropdown-menu .dropdown-menu {
+	left: auto;
+	right: 100%;
+	top: 0;
 	}
 }

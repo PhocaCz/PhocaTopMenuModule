@@ -45,13 +45,13 @@
 		<description><![CDATA[ Phoca Top Menu Module - a Joomla! CMS module which displays horizontal top menu in Joomla! administration. ]]></description>
 		<element>mod_phocatopmenu</element>
 		<type>module</type>
-		<version>6.0.2</version>
-		<infourl title="Phoca Top Menu Module 6.0.2">https://www.phoca.cz/</infourl>
+		<version>6.0.3</version>
+		<infourl title="Phoca Top Menu Module 6.0.3">https://www.phoca.cz/</infourl>
 		<changelogurl>https://raw.githubusercontent.com/PhocaCz/PhocaTopMenuModule/master/changelog6.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaTopMenuModule/releases/download/6.0.2/mod_phocatopmenu_v6.0.2.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/PhocaCz/PhocaTopMenuModule/releases/download/6.0.3/mod_phocatopmenu_v6.0.3.zip</downloadurl>
 		</downloads>
-		<sha512>03e1f512f3786d0a584b34e6aeb2645867733bd36a3447ddbb84ca97e40630f7a1ab9088fb60bd8f24929a97f0dca785c98614e0d9ee85ded088861c86553eec</sha512>
+		<sha512>484b348da16ba4f452148dbd0b38f2389c3c5da6fcefdcddc9ac51a049185e2f2f229f9e91e4d36d346e94b39d701a6163113b4f9ca006cdfb7841d9364c2ff2</sha512>
 		<tags>
 			<tag>stable</tag>
 		</tags>

@@ -3,6 +3,14 @@
 	<changelog>
 		<element>mod_phocatopmenu</element>
 		<type>module</type>
+		<version>6.0.3</version>
+		<addition>
+			<item><![CDATA[Added new parameter "Open Submenus to the Left at Right Edge"]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>mod_phocatopmenu</element>
+		<type>module</type>
 		<version>6.0.2</version>
 		<addition>
 			<item><![CDATA[Added new parameter: Hide Joomla Side Menu]]></item>
